@@ -52,6 +52,7 @@ header p {
 .card img {
   width: 100%;
   max-width: 96px;
+  height: auto;
 }
 
 .card .number {
@@ -64,4 +65,16 @@ header p {
   font-weight: bold;
   margin: 2px 0 0;
   color: #f0e9ff;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
